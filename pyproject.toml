@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "promptqa"
+version = "0.1.0"
+description = "提示词可执行性质检器：矛盾、缺要素、说明性文字、占位符残留（纯标准库，可选 LLM 复核）"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "MJJ01282007", email = "MJJ01282007@users.noreply.github.com" }]
+keywords = ["prompt", "lint", "qa", "llm", "image-generation"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = []
+
+[project.scripts]
+promptqa = "promptqa.cli:main"
+
+[tool.setuptools]
+packages = ["promptqa"]
