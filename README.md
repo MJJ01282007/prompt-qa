@@ -322,3 +322,14 @@ OK
 ## 8. 许可
 
 MIT，见 [LICENSE](LICENSE)。
+
+## 相关项目
+
+同系列的独立小工具，每个都能单独用：
+
+| 项目 | 干什么 |
+| --- | --- |
+| [prompt-lint](https://github.com/MJJ01282007/prompt-lint) | 提示词规则体检：风格冲突、要素缺失、否定堆叠、占位符 |
+| [prompt-studio](https://github.com/MJJ01282007/prompt-studio) | 把长文本拆成结构化提示词（Flask + PWA + 安卓壳） |
+
+本项目的定位：提示词可执行性检查：矛盾、说明性文字、重复词、超长句。
